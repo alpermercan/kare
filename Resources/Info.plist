@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Ad ve sürüm app.env dosyasından yazılır -->
+	<key>CFBundleName</key><string>App</string>
+	<key>CFBundleDisplayName</key><string>App</string>
+	<key>CFBundleExecutable</key><string>App</string>
+	<key>CFBundleShortVersionString</key><string>0</string>
+	<!-- Ad değişse bile bu kimlik değişmez: izinler, ayarlar ve geçmiş buna bağlıdır -->
+	<key>CFBundleIdentifier</key><string>com.alpermercan.kare</string>
+	<key>CFBundleIconFile</key><string>AppIcon</string>
+	<key>CFBundlePackageType</key><string>APPL</string>
+	<key>CFBundleVersion</key><string>2</string>
+	<key>CFBundleDevelopmentRegion</key><string>en</string>
+	<key>CFBundleLocalizations</key><array><string>en</string><string>tr</string></array>
+	<key>LSMinimumSystemVersion</key><string>14.0</string>
+	<key>LSUIElement</key><true/>
+	<key>NSHighResolutionCapable</key><true/>
+	<key>NSHumanReadableCopyright</key><string>© 2026 Alper Mercan. MIT License.</string>
+	<key>NSScreenCaptureUsageDescription</key><string>Reads the screen to capture the area you select. Images stay on this Mac.</string>
+	<key>NSDesktopFolderUsageDescription</key><string>Finds old screenshots on the Desktop so you can move them into history.</string>
+</dict>
+</plist>
